@@ -618,6 +618,8 @@ static CGFloat SolEase(CGFloat t)
   _dropTarget = -1;
   BOOL moved = dst >= 0 && [_game moveFrom:src index:idx to:dst];
   [self animateFrom:before];
+  if (moved && _focusPile == dst)
+    _focusIdx = [_game state]->p[dst].n - 1;
   if (moved)
     [self didAct];
 }
