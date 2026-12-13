@@ -1,0 +1,12 @@
+/* SPDX-License-Identifier: BSD-2-Clause
+   Copyright (c) 2026 Joseph Maloney */
+{
+    ApplicationName = "Solitaire";
+    ApplicationDescription = "Klondike solitaire";
+    ApplicationRelease = "1.0";
+    CFBundleIdentifier = "io.github.pkgdemon.Solitaire";
+    Copyright = "Copyright (c) 2026 Joseph Maloney";
+    CopyrightDescription = "BSD-2-Clause";
+    NSIcon = "Solitaire.png";
+    NSPrincipalClass = "NSApplication";
+}
